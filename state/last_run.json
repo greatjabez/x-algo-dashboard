@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "134239ebb5283c0bc824e76800ceb1e2a0a092ec",
+  "sha": "f8902ae4badffed982cf2fabc7fbbf27123c8a96",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -33,6 +33,7 @@
    "home-mixer:EnableFeedSurvey": false,
    "home-mixer:EnableFollowingRepliedUsersFacepile": false,
    "home-mixer:EnableHomeExcursionScores": true,
+   "home-mixer:EnableImmersiveEngagementCounts": false,
    "home-mixer:EnableImplicitEngagementSignals": true,
    "home-mixer:EnableInferredGenderHydration": true,
    "home-mixer:EnableInventoryHoldout": false,
@@ -220,8 +221,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-04T07:35:45.449769+09:00",
- "sha": "f8902ae4badffed982cf2fabc7fbbf27123c8a96",
+ "refreshed": "2026-12-05T11:46:43.416073+09:00",
+ "sha": "e7afa63da5c74739873b29ba8eda293a731f5d78",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -270,6 +271,7 @@
   "home-mixer:EnableMutualFollowJaccardHydration": false,
   "home-mixer:EnableNewUserMinEngagementFilter": false,
   "home-mixer:EnableNewUserSoftNsfwFilter": false,
+  "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": false,
   "home-mixer:EnablePageDecodeRerank": false,
   "home-mixer:EnablePageLogging": true,
   "home-mixer:EnablePageRlExploration": false,
@@ -332,7 +334,6 @@
   "home-mixer:PhoenixOonRepliesRootOnly": false,
   "home-mixer:PhoenixRetrievalExcludeSeenPosts": false,
   "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
-  "home-mixer:UseXdsForUas": true,
   "home-mixer:VMRankerEnableFallback": false,
   "home-mixer:VMRankerNegativityDemotionEnabled": false,
   "home-mixer:VMRankerSendContentDedupInputs": false,
@@ -351,7 +352,7 @@
   "vm-ranker:EnableAuthorDiversity": true,
   "vm-ranker:EnableOonRescoreForInNetworkRepliesRetweets": true,
   "vm-ranker:EnableQuotedVqvDurationCheck": false,
-  "vm-ranker:ExcludeIneligibleEngagementHeads": false,
+  "vm-ranker:ExcludeIneligibleEngagementHeads": true,
   "vm-ranker:MultiplierPreOffset": false,
   "vm-ranker:NegativityDemotionEnabled": false,
   "vm-ranker:NegativityDemotionRequireBoth": false,
