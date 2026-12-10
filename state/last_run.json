@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "e19d150d054046b0df526ebd21ac50d818167626",
+  "sha": "c0101e4d732a6dd950a7eddcb428405a01565365",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -21,6 +21,7 @@
    "home-mixer:EnableAuthorEngagementCountsHydration": true,
    "home-mixer:EnableAuthorServedMetricsExperimentBucket": false,
    "home-mixer:EnableBidirectionalFollowHydration": true,
+   "home-mixer:EnableCachedCritic": false,
    "home-mixer:EnableCachedPosts": true,
    "home-mixer:EnableColdStartThompsonSampling": true,
    "home-mixer:EnableContextFeatures": true,
@@ -49,8 +50,8 @@
    "home-mixer:EnableMutualFollowJaccardHydration": false,
    "home-mixer:EnableNewUserMinEngagementFilter": false,
    "home-mixer:EnableNewUserSoftNsfwFilter": false,
-   "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": false,
-   "home-mixer:EnableOrganicSameAuthorAdFilter": false,
+   "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": true,
+   "home-mixer:EnableOrganicSameAuthorAdFilter": true,
    "home-mixer:EnablePageDecodeRerank": false,
    "home-mixer:EnablePageLogging": true,
    "home-mixer:EnablePageRlExploration": false,
@@ -186,6 +187,7 @@
    "vm-ranker:CompletionWeight": 0.0,
    "vm-ranker:ContClickDwellTimeWeight": 0.385,
    "vm-ranker:ContDwellTimeWeight": 0.0075,
+   "vm-ranker:CriticWeight": 0.0,
    "vm-ranker:DwellWeight": 0.05,
    "vm-ranker:FavoriteWeight": 0.708,
    "vm-ranker:FollowAuthorWeight": 4.0,
@@ -222,8 +224,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-09T14:20:26.612842+09:00",
- "sha": "c0101e4d732a6dd950a7eddcb428405a01565365",
+ "refreshed": "2026-12-10T18:13:46.247454+09:00",
+ "sha": "26cc435747ccf318aa57aba1aa4d0e2960405f91",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -273,7 +275,7 @@
   "home-mixer:EnableMutualFollowJaccardHydration": false,
   "home-mixer:EnableNewUserMinEngagementFilter": false,
   "home-mixer:EnableNewUserSoftNsfwFilter": false,
-  "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": true,
+  "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": false,
   "home-mixer:EnableOrganicSameAuthorAdFilter": true,
   "home-mixer:EnablePageDecodeRerank": false,
   "home-mixer:EnablePageLogging": true,
@@ -339,7 +341,7 @@
   "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
   "home-mixer:VMRankerEnableFallback": false,
   "home-mixer:VMRankerNegativityDemotionEnabled": false,
-  "home-mixer:VMRankerSendContentDedupInputs": false,
+  "home-mixer:VMRankerSendContentDedupInputs": true,
   "home-mixer:VMRankerSendDebiasInputs": true,
   "home-mixer:VMRankerSendDppHistory": false,
   "home-mixer:VMRankerSendEngagementIneligible": true,
@@ -348,7 +350,7 @@
   "home-mixer:VMRankerSendPostTopics": false,
   "home-mixer:ViewerZeroFavCodivertIsTreatment": false,
   "vm-ranker:ComputeValueModel": true,
-  "vm-ranker:ContentDedupEnabled": false,
+  "vm-ranker:ContentDedupEnabled": true,
   "vm-ranker:ContentDedupUseMd5": true,
   "vm-ranker:DppEnabled": true,
   "vm-ranker:DppGreedyOrder": false,
