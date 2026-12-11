@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "c0101e4d732a6dd950a7eddcb428405a01565365",
+  "sha": "26cc435747ccf318aa57aba1aa4d0e2960405f91",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -50,7 +50,7 @@
    "home-mixer:EnableMutualFollowJaccardHydration": false,
    "home-mixer:EnableNewUserMinEngagementFilter": false,
    "home-mixer:EnableNewUserSoftNsfwFilter": false,
-   "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": true,
+   "home-mixer:EnableNonNsfwConsumerSoftNsfwFilter": false,
    "home-mixer:EnableOrganicSameAuthorAdFilter": true,
    "home-mixer:EnablePageDecodeRerank": false,
    "home-mixer:EnablePageLogging": true,
@@ -116,7 +116,7 @@
    "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
    "home-mixer:VMRankerEnableFallback": false,
    "home-mixer:VMRankerNegativityDemotionEnabled": false,
-   "home-mixer:VMRankerSendContentDedupInputs": false,
+   "home-mixer:VMRankerSendContentDedupInputs": true,
    "home-mixer:VMRankerSendDebiasInputs": true,
    "home-mixer:VMRankerSendDppHistory": false,
    "home-mixer:VMRankerSendEngagementIneligible": true,
@@ -125,7 +125,7 @@
    "home-mixer:VMRankerSendPostTopics": false,
    "home-mixer:ViewerZeroFavCodivertIsTreatment": false,
    "vm-ranker:ComputeValueModel": true,
-   "vm-ranker:ContentDedupEnabled": false,
+   "vm-ranker:ContentDedupEnabled": true,
    "vm-ranker:ContentDedupUseMd5": true,
    "vm-ranker:DppEnabled": true,
    "vm-ranker:DppGreedyOrder": false,
@@ -224,8 +224,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-10T18:13:46.247454+09:00",
- "sha": "26cc435747ccf318aa57aba1aa4d0e2960405f91",
+ "refreshed": "2026-12-11T19:48:01.005179+09:00",
+ "sha": "0045f531483f4797cfba9f326aa1faec5931761d",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -338,6 +338,7 @@
   "home-mixer:PhoenixMoeCodivertViewerIsTreatment": false,
   "home-mixer:PhoenixOonRepliesRootOnly": false,
   "home-mixer:PhoenixRetrievalExcludeSeenPosts": false,
+  "home-mixer:RescoreCachedPostsOnExplicitRefresh": false,
   "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
   "home-mixer:VMRankerEnableFallback": false,
   "home-mixer:VMRankerNegativityDemotionEnabled": false,
