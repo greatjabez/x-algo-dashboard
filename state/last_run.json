@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "613091db2800fe843e3a3957eb3edf44e71215aa",
+  "sha": "716b683178296a7b109de7c3b16273d7d2ebb040",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -26,6 +26,8 @@
    "home-mixer:EnableCachedPosts": true,
    "home-mixer:EnableColdStartThompsonSampling": true,
    "home-mixer:EnableContextFeatures": true,
+   "home-mixer:EnableCrossAccountSeenFilter": false,
+   "home-mixer:EnableCrossPlatformServedIds": false,
    "home-mixer:EnableEngagementCountsHydration": true,
    "home-mixer:EnableEntryIdRandomHash": false,
    "home-mixer:EnableExactPostHeads": false,
@@ -196,6 +198,7 @@
    "vm-ranker:DwellWeight": 0.05,
    "vm-ranker:FavoriteWeight": 0.708,
    "vm-ranker:FollowAuthorWeight": 4.0,
+   "vm-ranker:FutureTime5mWeight": 0.0,
    "vm-ranker:GrokAnalyzeWeight": 0.0,
    "vm-ranker:InNetworkDwellTimeWeightFactor": -1.0,
    "vm-ranker:InNetworkEngagementWeightFactor": -1.0,
@@ -229,8 +232,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-17T10:43:22.528830+09:00",
- "sha": "716b683178296a7b109de7c3b16273d7d2ebb040",
+ "refreshed": "2026-12-18T09:14:03.686030+09:00",
+ "sha": "309040d8cd96f381f322f477d33d231975821a98",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -298,6 +301,7 @@
   "home-mixer:EnablePopularPostsSource": true,
   "home-mixer:EnablePostEngagers": false,
   "home-mixer:EnablePostHeadsCard": false,
+  "home-mixer:EnablePostHeadsSupplementaryFrame": false,
   "home-mixer:EnablePrompts": true,
   "home-mixer:EnablePublishSeenIdsToKafka": true,
   "home-mixer:EnableQuotedVqvDurationCheck": false,
@@ -428,7 +432,7 @@
   "vm-ranker:DwellWeight": 0.05,
   "vm-ranker:FavoriteWeight": 0.708,
   "vm-ranker:FollowAuthorWeight": 4.0,
-  "vm-ranker:FutureTime5mWeight": 0.0,
+  "vm-ranker:FutureTime5mWeight": 0.000225,
   "vm-ranker:GrokAnalyzeWeight": 0.0,
   "vm-ranker:InNetworkDwellTimeWeightFactor": -1.0,
   "vm-ranker:InNetworkEngagementWeightFactor": -1.0,
