@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "309040d8cd96f381f322f477d33d231975821a98",
+  "sha": "706805eb64838b32149655d53aad106794f71122",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -165,7 +165,7 @@
    "home-mixer:NotInterestedWeight": -61.8,
    "home-mixer:OpenLinkWeight": 0.2,
    "home-mixer:PhotoExpandWeight": 0.05,
-   "home-mixer:PostUnexploredWeight": 0.015,
+   "home-mixer:PostUnexploredWeight": 0.02,
    "home-mixer:PostVideoWeight": 25.0,
    "home-mixer:ProfileClickWeight": 0.0,
    "home-mixer:QuoteWeight": 7.0,
@@ -212,7 +212,7 @@
    "vm-ranker:OonWeightFactor": 0.75,
    "vm-ranker:OpenLinkWeight": 0.2,
    "vm-ranker:PhotoExpandWeight": 0.05,
-   "vm-ranker:PostUnexploredWeight": 0.015,
+   "vm-ranker:PostUnexploredWeight": 0.02,
    "vm-ranker:PostVideoWeight": 25.0,
    "vm-ranker:ProfileClickWeight": 0.0,
    "vm-ranker:ProfileVisitSecsWeight": 0.01,
@@ -233,8 +233,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-23T10:04:19.885665+09:00",
- "sha": "706805eb64838b32149655d53aad106794f71122",
+ "refreshed": "2026-12-24T10:11:24.041070+09:00",
+ "sha": "7e15606a396122627075f34345461fa9090c8ac2",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -347,6 +347,7 @@
   "home-mixer:EnableWhoToFollowModule": true,
   "home-mixer:EnableXaiVfClient": true,
   "home-mixer:HistoryTopicsEnabled": false,
+  "home-mixer:LicensedGamblingForYouFilterEnabled": false,
   "home-mixer:LogSlateContext": false,
   "home-mixer:NewUserMinEngagementFilterUseRatio": true,
   "home-mixer:PhoenixMoeCodivertViewerIsControl": false,
@@ -357,6 +358,7 @@
   "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
   "home-mixer:VMRankerEnableFallback": false,
   "home-mixer:VMRankerNegativityDemotionEnabled": false,
+  "home-mixer:VMRankerPropagateQuotedPromotesShares": false,
   "home-mixer:VMRankerSendContentDedupInputs": true,
   "home-mixer:VMRankerSendDebiasInputs": true,
   "home-mixer:VMRankerSendDppHistory": false,
@@ -430,6 +432,12 @@
   "vm-ranker:ContClickDwellTimeWeight": 0.385,
   "vm-ranker:ContDwellTimeWeight": 0.0075,
   "vm-ranker:CriticWeight": 0.0,
+  "vm-ranker:DormantInNetworkDwellWeight": 0.0,
+  "vm-ranker:DormantInNetworkFavoriteOrRetweetWeight": 0.0,
+  "vm-ranker:DormantInNetworkFavoriteWeight": 0.0,
+  "vm-ranker:DormantInNetworkLargeDwellWeight": 0.0,
+  "vm-ranker:DormantInNetworkLargeFavoriteWeight": 0.0,
+  "vm-ranker:DormantInNetworkRetweetWeight": 0.0,
   "vm-ranker:DwellWeight": 0.05,
   "vm-ranker:FavoriteWeight": 0.708,
   "vm-ranker:FollowAuthorWeight": 4.0,
