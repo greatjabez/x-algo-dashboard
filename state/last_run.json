@@ -1,6 +1,6 @@
 {
  "base": {
-  "sha": "706805eb64838b32149655d53aad106794f71122",
+  "sha": "7e15606a396122627075f34345461fa9090c8ac2",
   "switches": {
    "home-mixer:AdsUserLoadEvenSpread": false,
    "home-mixer:AuthorIsControl": false,
@@ -113,6 +113,7 @@
    "home-mixer:EnableWhoToFollowModule": true,
    "home-mixer:EnableXaiVfClient": true,
    "home-mixer:HistoryTopicsEnabled": false,
+   "home-mixer:LicensedGamblingForYouFilterEnabled": false,
    "home-mixer:LogSlateContext": false,
    "home-mixer:NewUserMinEngagementFilterUseRatio": true,
    "home-mixer:PhoenixMoeCodivertViewerIsControl": false,
@@ -123,6 +124,7 @@
    "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
    "home-mixer:VMRankerEnableFallback": false,
    "home-mixer:VMRankerNegativityDemotionEnabled": false,
+   "home-mixer:VMRankerPropagateQuotedPromotesShares": false,
    "home-mixer:VMRankerSendContentDedupInputs": true,
    "home-mixer:VMRankerSendDebiasInputs": true,
    "home-mixer:VMRankerSendDppHistory": false,
@@ -196,6 +198,12 @@
    "vm-ranker:ContClickDwellTimeWeight": 0.385,
    "vm-ranker:ContDwellTimeWeight": 0.0075,
    "vm-ranker:CriticWeight": 0.0,
+   "vm-ranker:DormantInNetworkDwellWeight": 0.0,
+   "vm-ranker:DormantInNetworkFavoriteOrRetweetWeight": 0.0,
+   "vm-ranker:DormantInNetworkFavoriteWeight": 0.0,
+   "vm-ranker:DormantInNetworkLargeDwellWeight": 0.0,
+   "vm-ranker:DormantInNetworkLargeFavoriteWeight": 0.0,
+   "vm-ranker:DormantInNetworkRetweetWeight": 0.0,
    "vm-ranker:DwellWeight": 0.05,
    "vm-ranker:FavoriteWeight": 0.708,
    "vm-ranker:FollowAuthorWeight": 4.0,
@@ -233,8 +241,8 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-24T10:11:24.041070+09:00",
- "sha": "7e15606a396122627075f34345461fa9090c8ac2",
+ "refreshed": "2026-12-25T10:06:09.837422+09:00",
+ "sha": "303c941ad2758d42e51c1224782d25782e9dcdb6",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
   "home-mixer:AuthorIsControl": false,
@@ -354,6 +362,7 @@
   "home-mixer:PhoenixMoeCodivertViewerIsTreatment": false,
   "home-mixer:PhoenixOonRepliesRootOnly": false,
   "home-mixer:PhoenixRetrievalExcludeSeenPosts": false,
+  "home-mixer:RescoreCachedPostsAfterDontLike": false,
   "home-mixer:RescoreCachedPostsAlways": false,
   "home-mixer:SkipCachedPostsOnExplicitRefresh": false,
   "home-mixer:VMRankerEnableFallback": false,
