@@ -241,7 +241,7 @@
    "vm-ranker:WeightPerturbationSigma": 0.0
   }
  },
- "refreshed": "2026-12-25T10:06:09.837422+09:00",
+ "refreshed": "2026-12-26T09:56:16.593796+09:00",
  "sha": "303c941ad2758d42e51c1224782d25782e9dcdb6",
  "switches": {
   "home-mixer:AdsUserLoadEvenSpread": false,
